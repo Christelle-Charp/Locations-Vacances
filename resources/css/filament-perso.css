@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Corrige la taille des icônes Filament */
+.fi-icon {
+    width: 1.25rem; /* 20px */
+    height: 1.25rem;
+}

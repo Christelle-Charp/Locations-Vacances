@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .litepicker-day.reserved-day {
+    @apply bg-red-600 text-white rounded-full;
+    pointer-events: none !important;
+    cursor: default !important;
+  }
+
+  .litepicker-day.available-day {
+    @apply bg-green-600 text-white rounded-full;
+    pointer-events: none !important;
+    cursor: default !important;
+  }
+}
+
+/* Pour cacher le footer du calendrier */
+.litepicker .container__footer {
+    display: none !important;
+}
+
+.reserved-day {
+    background-color: #dc2626 !important; /* rouge vif */
+    color: white !important;
+    border: white 1px solid;
+}
+
+.available-day {
+    background-color: #16a34a !important; /* vert vif */
+    color: white !important;
+    border: white 1px solid;
+}
+
+.day-item {
+    position: relative;
+}
+
+/* Demi-journée gauche */
+.half-left::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background-color: rgba(22, 163, 74, 0.5); 
+    z-index: 1;
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+}
+
+/* Demi-journée droite */
+.half-right::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    background-color: rgba(22, 163, 74, 0.5);
+    z-index: 1;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.primary-btn {
+  @apply bg-primary hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded;
+}
+
+.secondary-btn {
+  @apply bg-secondary hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded;
+}
+
+
+
+
+
+
+
+
+
+
+
